@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bronto CDN Demo</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header>
+    <h1>Bronto CDN Log Demo</h1>
+    <p>This site exists to generate varied CDN log data. Each page, asset, and path produces distinct log entries.</p>
+  </header>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="/products">Products</a>
+    <a href="/about">About</a>
+    <a href="/api/status">API Status</a>
+    <a href="/cache-test">Cache Test</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Static assets (cache hits)</h2>
+      <img src="/assets/logo.svg" alt="Logo" width="120" height="40">
+      <img src="/assets/hero.jpg" alt="Hero" width="600" height="200">
+    </section>
+
+    <section>
+      <h2>Navigation links generate varied log paths</h2>
+      <p>Each route below produces a distinct URL path in CDN logs, useful for demonstrating
+         path-based filtering in Bronto.</p>
+    </section>
+  </main>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>
